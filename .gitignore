@@ -1,0 +1,16 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/

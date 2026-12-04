@@ -1,0 +1,10 @@
+{
+  "name": "xuanji-fortune-client",
+  "version": "0.3.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Xuanji API reference client and MCP setup guide",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node status.mjs", "test": "node --test status.test.mjs" }
+}
