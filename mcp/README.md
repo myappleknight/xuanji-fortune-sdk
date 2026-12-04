@@ -1,5 +1,19 @@
 # 玄機 MCP 使用說明
 
+## 遠端連線（免安裝） · Remote setup
+
+在支援 Streamable HTTP 的 AI 助手新增遠端 MCP，把下方網址貼到伺服器欄位。試問「請用玄機查目前官網報價」。
+
+Add the URL below as a remote Streamable HTTP MCP server. Ask “Check the current Xuanji website price.” It supports API status and website offers. Use local setup below for a card balance.
+
+```text
+https://easylifehub.net/wp-json/xuanji/v1/mcp
+```
+
+遠端查詢無須卡號。若短時間內收到 HTTP 429，依 `Retry-After` 秒數稍後重試。 / No card is needed. On HTTP 429, wait for the `Retry-After` interval.
+
+## 本機安裝
+
 這個本機工具讓 AI 助手查詢玄機 API 狀態、官網公開價格和點數卡餘額。三項查詢都免費。
 
 想提問可到官網看預覽或領號排隊。官網已完成首筆私人報告付費驗收，一般訪客的結帳狀態與金額以即時方案為準。 [玄機命盤](https://easylifehub.net/xuanji_fortune/)

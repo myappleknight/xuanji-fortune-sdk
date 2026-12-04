@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.myappleknight/xuanji-fortune",
+  "title": "Xuanji Fortune",
+  "description": "Free Xuanji Fortune API status and website offer checks in Traditional Chinese and English.",
+  "repository": {
+    "url": "https://github.com/myappleknight/xuanji-fortune-sdk",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://easylifehub.net/wp-json/xuanji/v1/mcp"
+    }
+  ]
+}

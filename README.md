@@ -25,6 +25,8 @@ curl https://easylifehub.net/wp-json/xuanji/v1/service
 
 ## 用 AI 助手查詢
 
+支援遠端 MCP（Streamable HTTP）的助手，可直接貼上 `https://easylifehub.net/wp-json/xuanji/v1/mcp`，再問「請用玄機查目前官網報價」。這個入口提供免費的狀態與報價查詢。
+
 在 `mcp` 資料夾執行 `npm ci --omit=dev`，接著依 [MCP 安裝說明](mcp/README.md) 設定 AI 助手。完成後可試問：「幫我查玄機命盤 API 現在能用什麼？」
 
 ## 查點數餘額
