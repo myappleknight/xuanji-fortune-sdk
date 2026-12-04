@@ -1,0 +1,72 @@
+{
+  "info": {
+    "name": "Xuanji Fortune – Free API checks",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "玄機命盤免費 API 查詢。無須登入、付款或點數卡。 / Read-only examples with no credentials, personal data, or charges."
+  },
+  "item": [
+    {
+      "name": "查詢 API 狀態 / Check API status",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://easylifehub.net/wp-json/xuanji/v1/service",
+          "protocol": "https",
+          "host": [
+            "easylifehub",
+            "net"
+          ],
+          "path": [
+            "wp-json",
+            "xuanji",
+            "v1",
+            "service"
+          ]
+        },
+        "description": "確認目前 API 版本與第三方解讀是否開放。 / Check the API version and reading availability."
+      },
+      "response": []
+    },
+    {
+      "name": "查詢官網公開報價 / Check public website offer",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://easylifehub.net/wp-json/xuanji/v1/paid-reading/status",
+          "protocol": "https",
+          "host": [
+            "easylifehub",
+            "net"
+          ],
+          "path": [
+            "wp-json",
+            "xuanji",
+            "v1",
+            "paid-reading",
+            "status"
+          ]
+        },
+        "description": "確認官網當前方案。 / Read the current website offer. An empty offer means it is unavailable."
+      },
+      "response": []
+    }
+  ]
+}

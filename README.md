@@ -29,6 +29,10 @@ curl https://easylifehub.net/wp-json/xuanji/v1/service
 
 在 `mcp` 資料夾執行 `npm ci --omit=dev`，接著依 [MCP 安裝說明](mcp/README.md) 設定 AI 助手。完成後可試問：「幫我查玄機命盤 API 現在能用什麼？」
 
+## 用 Postman 試 API · Try the API in Postman
+
+下載並匯入 [玄機免費查詢集合](examples/xuanji-free-checks.postman_collection.json)。選「查詢 API 狀態」再按 Send。看到 `api_version: "v1"` 表示成功。兩個請求都不需要授權。 / Import the collection and send “Check API status.” Both requests are free and require no credentials.
+
 ## 查點數餘額
 
 將自己的點數卡存入本機環境變數 `XUANJI_POINT_CARD`。下列 Python 3 範例會查詢餘額，查詢不扣點。卡號只透過 HTTPS 傳給玄機，請勿貼到對話或放進網址。
